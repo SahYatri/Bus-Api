@@ -158,13 +158,3 @@ See `requirements.txt` for all dependencies:
 - python-multipart
 
 ---
-
-## License
-
-Specify your license here.
-
----
-
-## Author
-
-Specify author/contact info here.
